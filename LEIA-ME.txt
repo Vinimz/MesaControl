@@ -1,0 +1,2 @@
+MesaControl PWA
+Extraia os arquivos na raiz de um repositório GitHub público. Em Settings > Pages, selecione Deploy from a branch, main, / (root). Abra o endereço HTTPS publicado no Safari do iPhone. Compartilhar > Adicionar à Tela de Início. Abra pelo ícone, aguarde a preparação offline e teste em modo avião. Faça uma reserva fictícia, feche e reabra, exporte backup e teste restauração antes de usar dados reais. Não envie backups ao repositório. Dados locais podem ser apagados pelo sistema.
